@@ -11,6 +11,9 @@
     "directory": "packages/adapter-codex"
   },
   "homepage": "https://github.com/ivncmp/dtoolkit/tree/main/packages/adapter-codex",
+  "bugs": {
+    "url": "https://github.com/ivncmp/dtoolkit/issues"
+  },
   "publishConfig": {
     "access": "public"
   },
